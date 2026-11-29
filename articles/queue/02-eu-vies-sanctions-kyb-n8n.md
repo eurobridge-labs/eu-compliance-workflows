@@ -1,0 +1,3 @@
+# Design an n8n KYB workflow around evidence freshness
+
+In n8n, normalize a VAT country code and number before sending a request to the [VIES and sanctions Actor](https://apify.com/eurobridge-labs/eu-vies-sanctions-lei-mcp). Store the queried identifier, source, timestamp and returned status with the procurement record. Branch separately for a negative match, invalid input and unavailable source: a timeout is not a clean screening result. Route ambiguous name matches to a human, and set a re-screening interval appropriate to your policy. Do not put credentials in workflow exports. See the [suite directory](https://github.com/eurobridge-labs/.github) for setup.

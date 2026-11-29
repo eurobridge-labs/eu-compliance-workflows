@@ -1,0 +1,3 @@
+# Validate UBL invoice evidence before an agent takes action
+
+An invoice agent should validate the exact XML bytes it received before summarizing or routing them. Use the [Peppol and e-invoice Actor](https://apify.com/eurobridge-labs/eu-peppol-einvoice-mcp), retain a hash and validation messages, and distinguish document validation from recipient discovery. Check identifiers and decimal amounts without floating point rounding. An unavailable directory or incomplete result should stop automated routing; a valid invoice is not proof that payment is authorized. Restrict invoice data and credentials in logs. The [suite directory](https://github.com/eurobridge-labs/.github) links examples.

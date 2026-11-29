@@ -1,0 +1,3 @@
+# Make a vendor posture audit reproducible
+
+A public domain audit is a point-in-time observation, not an assessment of a supplier’s internal controls. With the [posture Actor](https://apify.com/eurobridge-labs/eu-nis2-dora-posture-mcp), retain the domain, timestamp, DNS and HTTPS observations, score and remediation alongside the policy version used for review. Compare changes over time, but distinguish unavailable evidence from a failed control. Route weak DMARC or TLS findings to a reviewer and verify remediation with a fresh check. Avoid treating a score alone as NIS2 or DORA compliance. Client setup is in the [suite directory](https://github.com/eurobridge-labs/.github).

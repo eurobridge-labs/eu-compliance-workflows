@@ -1,0 +1,3 @@
+# Build an evidence-first CRA dependency gate in GitHub Actions
+
+Start with a locked manifest or a validated CycloneDX SBOM. Record the commit SHA, input digest and tool version next to the results. Use the [CRA Actor](https://apify.com/eurobridge-labs/eu-cra-euvd-compliance-mcp) to collect EUVD evidence, then separate a completed lookup from a policy decision: fail closed on malformed inputs or unavailable upstream evidence, and apply severity and exception rules in your own repository. Keep an expiry and owner on each exception. A vulnerability match is triage evidence, not a legal CRA assessment. The [suite directory](https://github.com/eurobridge-labs/.github) links client and CI examples.
