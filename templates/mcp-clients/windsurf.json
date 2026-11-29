@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "cra": {
+      "serverUrl": "https://eurobridge-labs--eu-cra-euvd-compliance-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    },
+    "kyb": {
+      "serverUrl": "https://eurobridge-labs--eu-vies-sanctions-lei-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    },
+    "peppol": {
+      "serverUrl": "https://eurobridge-labs--eu-peppol-einvoice-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    },
+    "nis2": {
+      "serverUrl": "https://eurobridge-labs--eu-nis2-dora-posture-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  }
+}
