@@ -2,7 +2,7 @@
 
 Examples for CRA, NIS2, e-invoicing and KYB, plus a weekly public-source vulnerability radar. These are starting points for technical triage, not legal advice or a compliance certification.
 
-<!-- radar:latest -->Latest digest: [Week 48, 2026](radar/2026-W48.md)<!-- /radar:latest -->
+<!-- radar:latest -->Latest digest: [Week 49, 2026](radar/2026-W49.md)<!-- /radar:latest -->
 
 ## GitHub Actions templates
 
